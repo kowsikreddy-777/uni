@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Dev
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+.github/
+.gitignore
+
+# Docs
+*.md
+*.pdf
+*.xlsx
+
+# Uploads (mounted as volume in prod)
+uploads/
+
+# Client (built separately)
+client/
+
+# Mobile
+mobile/
+
+# Tests
+tests/
+
+# IDE
+.vscode/
+.idea/
